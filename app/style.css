@@ -1,0 +1,137 @@
+/* Vietnam in Numbers — a statistics-bureau look of our own: warm
+   paper, ink text, flag red and gold, everything set in system fonts
+   so the site needs no network at all. */
+
+:root {
+  --paper: #faf7f1;
+  --card: #ffffff;
+  --ink: #232833;
+  --muted: #6a7180;
+  --red: #b3282d;
+  --red-dark: #8c1d21;
+  --gold: #e8a33d;
+  --teal: #1f7a6d;
+  --line: #e6dfd2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.55;
+}
+
+header.site {
+  background: var(--red-dark);
+  color: #fff;
+  border-bottom: 4px solid var(--gold);
+}
+.header-in {
+  max-width: 1080px; margin: 0 auto; padding: 14px 20px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px;
+}
+.brand { color: #fff; text-decoration: none; font-weight: 800; font-size: 1.25rem; letter-spacing: 0.2px; }
+.brand small { display: block; font-weight: 400; font-size: 0.72rem; opacity: 0.85; letter-spacing: 1.5px; text-transform: uppercase; }
+.nav { display: flex; flex-wrap: wrap; gap: 4px; margin-left: auto; }
+.nav a {
+  color: #ffd9a8; text-decoration: none; padding: 6px 12px; border-radius: 999px; font-size: 0.95rem;
+}
+.nav a:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.nav a.active { background: var(--gold); color: #40260a; font-weight: 700; }
+
+main { max-width: 1080px; margin: 0 auto; padding: 26px 20px 10px; }
+
+.kicker { color: var(--red); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: 0.78rem; margin: 0 0 6px; }
+h1 { font-size: 2.3rem; margin: 0 0 10px; line-height: 1.15; }
+.page-title { font-size: 2rem; }
+.lede { font-size: 1.08rem; color: #3c4353; max-width: 46rem; }
+
+.hero { display: grid; grid-template-columns: 1fr 210px; gap: 26px; align-items: center; }
+.hero-big { margin-top: 18px; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.hero-num { font-size: 3.4rem; font-weight: 800; color: var(--red); font-variant-numeric: tabular-nums; }
+.hero-cap { color: var(--muted); max-width: 22rem; }
+.vn-map { width: 100%; height: auto; }
+.map-label { font-size: 11.5px; fill: var(--ink); font-weight: 600; }
+
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 22px 0; }
+.tile {
+  background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--gold);
+  border-radius: 10px; padding: 14px 16px;
+}
+.tile-value { font-size: 1.7rem; font-weight: 800; color: var(--red-dark); font-variant-numeric: tabular-nums; }
+.tile-label { font-weight: 600; margin-top: 2px; }
+.tile-sub { color: var(--muted); font-size: 0.85rem; }
+
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 20px 22px; margin: 18px 0;
+}
+.card h2 { margin: 0 0 10px; font-size: 1.3rem; color: var(--red-dark); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.grid2 .card { margin: 0; }
+section.grid2 { margin: 18px 0; }
+
+.chart { width: 100%; height: auto; display: block; }
+.ch-axis { font-size: 11px; fill: var(--muted); }
+.ch-val { font-size: 12px; font-weight: 700; fill: var(--ink); font-variant-numeric: tabular-nums; }
+.ch-name { font-size: 12.5px; fill: var(--ink); font-weight: 600; }
+.ch-centre { font-size: 15px; font-weight: 800; fill: var(--ink); }
+.ch-band { font-size: 10.5px; fill: var(--ink); font-weight: 600; }
+.donut { max-width: 260px; margin: 0 auto; }
+.donut-wrap { display: grid; grid-template-columns: 260px 1fr; gap: 18px; align-items: center; }
+.legend-list { list-style: none; margin: 0; padding: 0; }
+.legend-list li { margin: 8px 0; }
+.legend { color: var(--muted); }
+.sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 7px; vertical-align: -1px; }
+.sw.male { background: #38618c; }
+.sw.female { background: var(--red); }
+
+.src { color: var(--muted); font-size: 0.85rem; }
+.more { color: var(--red); font-weight: 700; text-decoration: none; }
+.more:hover { text-decoration: underline; }
+.miles { margin: 0; padding-left: 20px; }
+.miles li { margin: 7px 0; }
+
+.explorer { background: #fdf6e9; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 8px; }
+.explorer input[type="range"] { width: 100%; accent-color: var(--red); }
+.explorer-out { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 8px; text-align: center; }
+.ex-num { display: block; font-size: 1.45rem; font-weight: 800; color: var(--red-dark); font-variant-numeric: tabular-nums; }
+.ex-cap { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; }
+
+.seg { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.seg-btn {
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  padding: 7px 14px; border-radius: 999px; font-size: 0.95rem; cursor: pointer;
+}
+.seg-btn.active { background: var(--red); border-color: var(--red); color: #fff; font-weight: 700; }
+
+input[type="search"] {
+  width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+  font-size: 1rem; background: var(--paper);
+}
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.96rem; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+th { color: var(--red-dark); cursor: pointer; white-space: nowrap; }
+td { font-variant-numeric: tabular-nums; }
+.note-cell { font-variant-numeric: normal; color: #3c4353; }
+
+footer.site {
+  max-width: 1080px; margin: 26px auto 0; padding: 18px 20px 30px;
+  color: var(--muted); font-size: 0.88rem; border-top: 1px solid var(--line);
+}
+
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-map { max-width: 170px; margin: 0 auto; }
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+  .grid2 { grid-template-columns: 1fr; }
+  .donut-wrap { grid-template-columns: 1fr; }
+  .explorer-out { grid-template-columns: repeat(2, 1fr); }
+  h1 { font-size: 1.8rem; }
+  .hero-num { font-size: 2.6rem; }
+  .nav { margin-left: 0; }
+}
